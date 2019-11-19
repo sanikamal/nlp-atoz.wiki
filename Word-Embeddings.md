@@ -51,4 +51,22 @@ approach to learn the word embedding; they are:
 - Continuous Skip-Gram Model.
 
 The CBOW model learns the embedding by predicting the current word based on its context. The continuous skip-gram model learns by predicting the surrounding words given a current word.
+
 ![CBOW](images/cbow.png)
+
+### GloVe
+
+The Global Vectors for Word Representation, or GloVe, the algorithm is an extension to the
+Word2Vec method for efficiently learning word vectors, developed by Pennington, et al. at
+Stanford. Classical vector space model representations of words were developed using matrix factorization techniques such as Latent Semantic Analysis (LSA) that do a good job of using global text statistics but are not as good as the learned methods like Word2Vec at capturing meaning and demonstrating it on tasks like calculating analogies.
+
+GloVe is an approach to marry both the global statistics of matrix factorization techniques
+like LSA with the local context-based learning in Word2Vec. Rather than using a window to
+define local context, GloVe constructs an explicit word-context or word co-occurrence matrix
+using statistics across the whole text corpus. The result is a learning model that may result in
+generally better word embeddings.
+
+> GloVe, is a new global log-bilinear regression model for the unsupervised learning of
+word representations that outperforms other models on word analogy, word similarity,
+and named entity recognition tasks.
+    — GloVe: Global Vectors for Word Representation, 2014.
